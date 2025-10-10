@@ -51,15 +51,15 @@ function App() {
               <ul className="list-none space-y-3 text-green-300">
                 <li className="flex items-start gap-2">
                   <Star size={16} className="mt-1 flex-shrink-0" />
-                  Assisted in monitoring and analyzing electricity consumption data from Automatic Meter Reading (AMR) systems to ensure accurate billing and efficient energy distribution
+                  Monitored electricity data through AMR systems for billing accuracy
                 </li>
                 <li className="flex items-start gap-2">
                   <Star size={16} className="mt-1 flex-shrink-0" />
-                  Supported the team in verifying transaction reports, reconciling customer data, and maintaining database accuracy for industrial and household energy users
+                  Assisted in verifying transaction reports and updating customer records
                 </li>
                 <li className="flex items-start gap-2">
                   <Star size={16} className="mt-1 flex-shrink-0" />
-                  Collaborated with engineers and administrative staff to improve workflow efficiency and documentation within the energy transaction management system
+                  Supported workflow and documentation in energy transaction management
                 </li>
               </ul>
             </div>
