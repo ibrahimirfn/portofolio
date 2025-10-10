@@ -200,7 +200,7 @@ function App() {
                 <Star size={16} /> Programming Assistant • 2025 - now
               </li>
               <li className="flex items-center gap-2">
-                <Star size={16} /> CGPA: 3.79/4.0
+                <Star size={16} /> CGPA: 3.81/4.0
               </li>
               <li className="flex items-center gap-2">
                 <Star size={16} /> Active in Organization, Committee, and Volunteer.
