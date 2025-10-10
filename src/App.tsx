@@ -45,6 +45,30 @@ function App() {
             <div className="border-l-4 border-green-400 pl-4 hover:bg-green-400/5 transition-colors p-4">
               <div className="flex items-center gap-2 mb-2">
                 <Briefcase className="text-green-500" />
+                <h3 className="text-xl font-bold">Transaction Energy Intern</h3>
+              </div>
+              <p className="text-green-500 mb-3">PT. PLN UP3 Surakarta • July 2025 - August 2025</p>
+              <ul className="list-none space-y-3 text-green-300">
+                <li className="flex items-start gap-2">
+                  <Star size={16} className="mt-1 flex-shrink-0" />
+                  Assisted in monitoring and analyzing electricity consumption data from Automatic Meter Reading (AMR) systems to ensure accurate billing and efficient energy distribution
+                </li>
+                <li className="flex items-start gap-2">
+                  <Star size={16} className="mt-1 flex-shrink-0" />
+                  Supported the team in verifying transaction reports, reconciling customer data, and maintaining database accuracy for industrial and household energy users
+                </li>
+                <li className="flex items-start gap-2">
+                  <Star size={16} className="mt-1 flex-shrink-0" />
+                  Collaborated with engineers and administrative staff to improve workflow efficiency and documentation within the energy transaction management system
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div className="space-y-8">
+            <div className="border-l-4 border-green-400 pl-4 hover:bg-green-400/5 transition-colors p-4">
+              <div className="flex items-center gap-2 mb-2">
+                <Briefcase className="text-green-500" />
                 <h3 className="text-xl font-bold">Assistant Officer</h3>
               </div>
               <p className="text-green-500 mb-3">Hibrida Jaya Utama • Jan 2025 - Feb 2025</p>
