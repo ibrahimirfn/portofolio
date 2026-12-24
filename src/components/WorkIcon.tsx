@@ -1,7 +1,7 @@
 import type { Work } from '../content';
 
 export default function WorkIcon({ work }: { work: Work }) {
-  if ('image' in work.icon) return <span className="tile"><img src={work.icon.image} alt="" /></span>;
+  if ('image' in work.icon) return <span className={`tile${work.icon.full ? ' full' : ''}`}><img src={work.icon.image} alt="" /></span>;
   switch (work.icon.glyph) {
     case 'credit':
       return (

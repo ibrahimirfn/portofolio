@@ -3,9 +3,15 @@ import calculator2 from './assets/calculator-2.webp';
 import finsense1 from './assets/finsense-1.webp';
 import finsense2 from './assets/finsense-2.webp';
 import finsenseLogo from './assets/finsense-logo.webp';
+import frutavora1 from './assets/frutavora-1.webp';
+import frutavora2 from './assets/frutavora-2.webp';
+import frutavoraLogo from './assets/frutavora-logo.webp';
 import hju1 from './assets/hju-1.webp';
 import hju2 from './assets/hju-2.webp';
 import hjuLogo from './assets/hju-logo.webp';
+import step1 from './assets/step-1.webp';
+import step2 from './assets/step-2.webp';
+import stepLogo from './assets/step-logo.svg';
 import tetris1 from './assets/tetris-1.webp';
 import tetris2 from './assets/tetris-2.webp';
 
@@ -122,7 +128,7 @@ export type Work = {
   kind: string;
   hint: string;
   color: string;
-  icon: { image: string } | { glyph: 'credit' | 'sentiment' | 'percent' | 'tetris' };
+  icon: { image: string; full?: boolean } | { glyph: 'credit' | 'sentiment' | 'percent' | 'tetris' };
   cover: Visual;
   facts: [string, string][];
   overview: Section;
@@ -130,7 +136,8 @@ export type Work = {
   did: Section;
   outcome: Section;
   visuals: Visual[];
-  code: string;
+  /** Leave out when the repository is private. */
+  code?: string;
 };
 
 export const works: Work[] = [
@@ -225,6 +232,37 @@ export const works: Work[] = [
     code: 'https://github.com/ibrahimirfn/analisis_sentimen',
   },
   {
+    id: 'step',
+    name: 'STEP',
+    full: 'Latihan STEP',
+    kind: 'Learning App',
+    hint: 'English practice, bit by bit',
+    color: '#ff9fd2',
+    icon: { image: stepLogo, full: true },
+    cover: { image: step1, alt: 'Latihan STEP home page with 258 practice questions in 22 skills' },
+    facts: [['Questions', '258'], ['Year', '2026'], ['Tools', 'HTML, CSS, JavaScript'], ['Language', 'Bahasa Indonesia']],
+    overview: {
+      title: 'Practice for the campus English test.',
+      text: 'STEP is the English proficiency test at Universitas Jenderal Soedirman. Latihan STEP is an independent practice site for it, with 258 original questions across listening, structure and reading. Every answer is explained in Indonesian.',
+    },
+    challenge: {
+      title: 'Studying a little, every day.',
+      text: 'A thick preparation book is easy to put off, and an answer key doesn’t tell you why you were wrong. Listening practice normally needs audio files too, which make a site heavier to build and share.',
+    },
+    did: {
+      title: 'Short lessons that explain mistakes.',
+      text: 'The questions follow 22 skills, so each session stays small. Streaks, points and a daily goal help build the habit. Wrong answers go into a notebook that brings them back after three days. For listening, the browser reads the conversations aloud, so no audio files are needed.',
+    },
+    outcome: {
+      title: 'A full practice site with nothing to install.',
+      text: 'It also has a timed simulation, grammar summaries and a dark mode. There is no account: progress stays in the learner’s own browser. It is not an official site of the university’s language centre.',
+    },
+    visuals: [
+      { image: step1, alt: 'Latihan STEP home page' },
+      { image: step2, alt: 'A Latihan STEP question after checking the answer, with the explanation below' },
+    ],
+  },
+  {
     id: 'hju',
     name: 'HJU',
     full: 'Hibrida Jaya Utama',
@@ -255,6 +293,37 @@ export const works: Work[] = [
       { image: hju2, alt: 'Company priorities section with a greenhouse photo' },
     ],
     code: 'https://github.com/ibrahimirfn/HJU',
+  },
+  {
+    id: 'frutavora',
+    name: 'Frutavora',
+    full: 'Frutavora',
+    kind: 'Web Development',
+    hint: 'smoothie bowls in Yogyakarta',
+    color: '#ffd2ec',
+    icon: { image: frutavoraLogo, full: true },
+    cover: { image: frutavora1, alt: 'Frutavora home page with smoothie bowls and the headline “Sweet Dessert For Your Mood”' },
+    facts: [['Client', 'Frutavora, Yogyakarta'], ['Year', '2026'], ['Tools', 'React, TypeScript, Tailwind CSS']],
+    overview: {
+      title: 'A website for a smoothie bowl shop.',
+      text: 'Frutavora sells smoothie bowls, fresh juice and fruit ice cream on Jalan Damai in Yogyakarta. The site shows the menu and tells people where to find the shop.',
+    },
+    challenge: {
+      title: 'The fruit has to do the selling.',
+      text: 'The shop sells in person and through delivery apps, so a visitor should see what looks good first. The way to order or visit should then be easy to find.',
+    },
+    did: {
+      title: 'A photo menu you can swipe.',
+      text: 'I built a single page around the shop’s own photos and its bright pink. The menu is a row of 17 large cards that you swipe through, from bowls and smoothies to rujak. Each card lists the ingredients and the size.',
+    },
+    outcome: {
+      title: 'From craving to directions on one page.',
+      text: 'The page brings together the menu, opening hours, a map and a link to order on GoFood. The code is private.',
+    },
+    visuals: [
+      { image: frutavora1, alt: 'Frutavora home page' },
+      { image: frutavora2, alt: 'Frutavora menu with a row of smoothie bowl cards' },
+    ],
   },
   {
     id: 'calculator',

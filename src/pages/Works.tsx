@@ -3,10 +3,12 @@ import { Figure } from '../components/Art';
 import Footer from '../components/Footer';
 import { works } from '../content';
 
+const COUNT = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten'];
+
 export default function Works() {
   return (
     <main className="works">
-      <h1><b>Six projects,</b> from credit models to a game.</h1>
+      <h1><b>{COUNT[works.length] ?? works.length} projects,</b> from credit models to a game.</h1>
       <ul>
         {works.map((w) => (
           <li key={w.id} className="reveal">

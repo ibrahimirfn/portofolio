@@ -46,7 +46,7 @@ export default function WorkDetail({ work }: { work: Work }) {
   return (
     <main className="detail">
       <h1>{work.full}</h1>
-      <a className="chip dark" href={work.code}><Github size={16} aria-hidden="true" /> See the code</a>
+      {work.code && <a className="chip dark" href={work.code}><Github size={16} aria-hidden="true" /> See the code</a>}
 
       <article className="win" ref={win}>
         <div className="bar">
