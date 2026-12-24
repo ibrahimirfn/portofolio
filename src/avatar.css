@@ -1,16 +1,16 @@
 .avatar { display: block; padding: 0; border: 0; background: none; cursor: pointer; --lx: 0; --ly: 0; perspective: 900px; }
 .avatar svg { display: block; width: 100%; height: auto; overflow: visible; filter: drop-shadow(0 22px 24px rgb(38 62 110 / .22)); transform: rotateY(calc(var(--lx) * 9deg)) rotateX(calc(var(--ly) * -7deg)) rotate(calc(var(--lx) * 2deg)); }
-.av-back { transform: translate(calc(var(--lx) * -9px), calc(var(--ly) * -6px)); }
-.av-face { transform: translate(calc(var(--lx) * 11px), calc(var(--ly) * 8px)); }
-.av-nose { transform: translate(calc(var(--lx) * 18px), calc(var(--ly) * 12px)); }
+.av-back { transform: translate(calc(var(--lx) * -7px), calc(var(--ly) * -4px)); }
+.av-face { transform: translate(calc(var(--lx) * 7px), calc(var(--ly) * 5px)); }
+.av-nose { transform: translate(calc(var(--lx) * 11px), calc(var(--ly) * 8px)); }
 .av-shine { transform: translate(calc(var(--lx) * -4px), calc(var(--ly) * -3px)); }
 .av-hair { transform: translate(calc(var(--lx) * 4px), calc(var(--ly) * 3px)); }
-.av-pupil { transform: translate(calc(var(--lx) * 11px), calc(var(--ly) * 7px)); }
-.av-lid { transform: translateY(8px); animation: blink 4.6s infinite; }
+.av-pupil { transform: translate(calc(var(--lx) * 7px), calc(var(--ly) * 3px)); }
+.av-lid { transform: translateY(0); animation: blink 4.6s infinite; }
 .av-brows { transition: transform .3s; }
 .av-smile, .av-calm { transition: opacity .16s; }
 .av-smile, .happy .av-calm { opacity: 0; }
 .happy .av-smile { opacity: 1; }
-.happy .av-brows { transform: translateY(-9px); }
-@keyframes blink { 0%, 94%, 100% { transform: translateY(8px); } 97% { transform: translateY(52px); } }
+.happy .av-brows { transform: translateY(-4px); }
+@keyframes blink { 0%, 94%, 100% { transform: translateY(0); } 97% { transform: translateY(28px); } }
 @media (prefers-reduced-motion: reduce) { .av-lid { animation: none; } }
