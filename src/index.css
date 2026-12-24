@@ -80,12 +80,13 @@ a:hover > .roll span, a:hover > .roll::after { transform: translateY(-100%); }
 .orbit { position: absolute; inset: 0; pointer-events: none; }
 .app { position: absolute; left: var(--x); top: var(--y); translate: -50% -50%; text-align: center; font-size: 15px; pointer-events: auto; transition: left .9s var(--ease), top .9s var(--ease), opacity .5s, scale .9s var(--ease); }
 .home:not(.ready) .app { left: 50%; top: 50%; opacity: 0; scale: .3; }
-.app-0 { --x: 21%; --y: 32%; } .app-1 { --x: 31%; --y: 56%; } .app-2 { --x: 20%; --y: 78%; }
-.app-3 { --x: 69%; --y: 27%; } .app-4 { --x: 81%; --y: 49%; } .app-5 { --x: 73%; --y: 77%; }
+.app-0 { --x: 21%; --y: 27%; } .app-1 { --x: 32%; --y: 45%; } .app-2 { --x: 16%; --y: 58%; } .app-3 { --x: 25%; --y: 80%; }
+.app-4 { --x: 68%; --y: 24%; } .app-5 { --x: 83%; --y: 37%; } .app-6 { --x: 71%; --y: 56%; } .app-7 { --x: 82%; --y: 76%; }
 .bob { display: grid; justify-items: center; gap: 10px; animation: bob 6s ease-in-out infinite; }
 @keyframes bob { 50% { transform: translateY(-9px); } }
 .tile { display: grid; place-items: center; width: 68px; height: 68px; border-radius: 15px; background: #fff; overflow: hidden; box-shadow: 0 10px 22px rgb(50 80 140 / .14); transition: scale .35s var(--ease); }
 .tile img { width: 76%; }
+.tile.full img { width: 100%; }
 .tile svg { width: 100%; }
 .app:hover .tile { scale: 1.14; }
 
@@ -228,11 +229,11 @@ a:hover .card i, a:focus-visible .card i { opacity: 1; translate: 0 0; }
   .intro { max-width: 78vw; font-size: 16px; margin-top: 18px; }
   .intro br { display: none; }
   .bubble { margin-bottom: 14px; }
-  .app { font-size: 13px; width: 100px; }
+  .app { font-size: 13px; line-height: 1.2; width: 84px; }
   .tile { width: 56px; height: 56px; border-radius: 13px; }
   .bob { gap: 6px; }
-  .app-0 { --x: 18%; --y: 20%; } .app-1 { --x: 50%; --y: 17%; } .app-2 { --x: 82%; --y: 20%; }
-  .app-3 { --x: 18%; --y: 80%; } .app-4 { --x: 50%; --y: 83%; } .app-5 { --x: 82%; --y: 80%; }
+  .app-0 { --x: 14%; --y: 21%; } .app-1 { --x: 38%; --y: 18%; } .app-2 { --x: 62%; --y: 21%; } .app-3 { --x: 86%; --y: 18%; }
+  .app-4 { --x: 14%; --y: 79%; } .app-5 { --x: 38%; --y: 82%; } .app-6 { --x: 62%; --y: 79%; } .app-7 { --x: 86%; --y: 82%; }
   .exp, .skills { padding-inline: 14px; }
   .exp-face { position: static; height: auto; margin-bottom: 24px; }
   .exp ol { grid-template-columns: 1fr; }

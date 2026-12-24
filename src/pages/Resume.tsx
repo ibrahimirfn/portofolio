@@ -20,7 +20,7 @@ export default function Resume() {
           </section>
         ))}
         <h2>Projects</h2>
-        <ul>{works.map((w) => <li key={w.id}><a href={w.code}>{w.full}</a>, {w.kind.toLowerCase()}</li>)}</ul>
+        <ul>{works.map((w) => <li key={w.id}>{w.code ? <a href={w.code}>{w.full}</a> : w.full}, {w.kind.toLowerCase()}</li>)}</ul>
         <h2>Education</h2>
         {education.map((e) => <h3 key={e.what}>{e.what}, {e.where} <span>{e.when}</span></h3>)}
         <h2>Certifications and awards</h2>
