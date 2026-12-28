@@ -1,16 +1,26 @@
 .avatar { display: block; padding: 0; border: 0; background: none; cursor: pointer; --lx: 0; --ly: 0; perspective: 900px; }
 .avatar svg { display: block; width: 100%; height: auto; overflow: visible; filter: drop-shadow(0 22px 24px rgb(38 62 110 / .22)); transform: rotateY(calc(var(--lx) * 9deg)) rotateX(calc(var(--ly) * -7deg)) rotate(calc(var(--lx) * 2deg)); }
-.av-back { transform: translate(calc(var(--lx) * -7px), calc(var(--ly) * -4px)); }
-.av-face { transform: translate(calc(var(--lx) * 7px), calc(var(--ly) * 5px)); }
-.av-nose { transform: translate(calc(var(--lx) * 11px), calc(var(--ly) * 8px)); }
-.av-shine { transform: translate(calc(var(--lx) * -4px), calc(var(--ly) * -3px)); }
-.av-hair { transform: translate(calc(var(--lx) * 4px), calc(var(--ly) * 3px)); }
-.av-pupil { transform: translate(calc(var(--lx) * 7px), calc(var(--ly) * 3px)); }
-.av-lid { transform: translateY(0); animation: blink 4.6s infinite; }
+/* Distances are in drawing units: the drawing is about 610 wide. */
+.av-back { transform: translate(calc(var(--lx) * -14px), calc(var(--ly) * -8px)); }
+.av-face { transform: translate(calc(var(--lx) * 14px), calc(var(--ly) * 10px)); }
+.av-nose { transform: translate(calc(var(--lx) * 22px), calc(var(--ly) * 15px)); }
+.av-shine { transform: translate(calc(var(--lx) * -8px), calc(var(--ly) * -6px)); }
+.av-hair { transform: translate(calc(var(--lx) * 8px), calc(var(--ly) * 6px)); }
+.av-pupil { transform: translate(calc(var(--lx) * 12px), calc(var(--ly) * 6px)); }
+.av-lid { animation: blink 4.6s infinite; }
+.av-lash { animation: lash 4.6s infinite; }
+.av-low { transform: translateY(16px); transition: transform .25s; }
 .av-brows { transition: transform .3s; }
 .av-smile, .av-calm { transition: opacity .16s; }
 .av-smile, .happy .av-calm { opacity: 0; }
 .happy .av-smile { opacity: 1; }
-.happy .av-brows { transform: translateY(-4px); }
-@keyframes blink { 0%, 94%, 100% { transform: translateY(0); } 97% { transform: translateY(28px); } }
-@media (prefers-reduced-motion: reduce) { .av-lid { animation: none; } }
+.happy .av-low { transform: translateY(3px); }
+.happy .av-brows { transform: translateY(-9px); }
+/* A smile starts with a wink. It is listed last so that it wins over a blink that is already running. */
+.happy .av-eye-r .av-lid { animation: blink 4.6s infinite, wink .75s .2s; }
+.happy .av-eye-r .av-lash { animation: lash 4.6s infinite, wink-lash .75s .2s; }
+@keyframes blink { 0%, 94%, 100% { transform: translateY(0); } 97% { transform: translateY(48px); } }
+@keyframes wink { 0%, 100% { transform: translateY(0); } 30%, 65% { transform: translateY(48px); } }
+@keyframes lash { 0%, 94.5%, 99.5%, 100% { opacity: 1; } 96%, 98% { opacity: .15; } }
+@keyframes wink-lash { 0%, 8%, 92%, 100% { opacity: 1; } 25%, 70% { opacity: .15; } }
+@media (prefers-reduced-motion: reduce) { .av-lid, .happy .av-eye-r .av-lid, .av-lash, .happy .av-eye-r .av-lash { animation: none; } }
